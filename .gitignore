@@ -1,0 +1,28 @@
+
+./gas-report.txt
+./gas-report.txt.gz
+./gas-report.txt.gz.part
+./gas-report.txt.gz.part.1
+./gas-report.txt.gz.part.2
+./gas-report.txt.gz.part.3
+./gas-report.txt.gz.part.4
+./gas-report.txt.gz.part.5
+
+.env
+
+coverage/
+artifacts/
+cache/
+deployments/hardhat/
+node_modules/
+coverage.json
+.idea
+
+# Synchronizer
+synchronizer/state.json
+synchronizer/logs/
+
+# Distribution state (local-only tracking)
+**/.distribution-state.json
+data/* 
+.DS_Store

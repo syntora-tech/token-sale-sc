@@ -1,0 +1,16 @@
+{
+	"rpcUrl": "https://your-rpc-endpoint.com",
+	"contractAddress": "0x0000000000000000000000000000000000000000",
+	"fromBlock": 0,
+	"toBlock": "latest",
+	"database": {
+		"tableName": "token_purchases",
+		"columns": {
+			"address": "user_address",
+			"totalAmount": "total_amount",
+			"purchaseCount": "purchase_count"
+		},
+		"useUpsert": false,
+		"upsertType": "postgresql"
+	}
+}

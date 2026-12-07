@@ -1,0 +1,15 @@
+{
+	"rpcUrl": "https://gateway.tenderly.co/public/sepolia",
+	"contractAddress": "0xF8D914974f146007d2F56A518D788adD38353f8c",
+	"fromBlock": 0,
+	"toBlock": "latest",
+	"database": {
+		"tableName": "token_purchases",
+		"columns": {
+			"address": "user_address",
+			"totalAmount": "total_amount",
+			"purchaseCount": "purchase_count"
+		}
+	}
+}
+
