@@ -1,0 +1,7 @@
+{
+	"tokenAddresses": ["MockUSDC", "MockUSDT"],
+	"amountPerAddress": "1000000000",
+	"loadFromDataFiles": true,
+	"sources": ["test_tokens"],
+	"addresses": []
+}

@@ -1,0 +1,76 @@
+{
+	"network": "testnet",
+	"treasury": {
+		"address": ""
+	},
+	"totalHardCap": "65000000",
+	"tiers": {
+		"privateSale": {
+			"startTime": "-1d",
+			"endTime": "+365d",
+			"allocationCap": "45000000",
+			"purchaseLimit": "625000"
+		},
+		"publicSale": {
+			"startTime": "-1d",
+			"endTime": "+365d",
+			"allocationCap": "20000000",
+			"purchaseLimit": "625000"
+		}
+	},
+	"paymentTokens": {
+		"hype": [
+			{
+				"address": "0x0000000000000000000000000000000000000000",
+				"name": "Native Token",
+				"symbol": "ETH",
+				"privateSale": {
+					"defaultPrice": "0.0001",
+					"couponPrice": "0.00005",
+					"enabled": true
+				},
+				"publicSale": {
+					"defaultPrice": "0.00015",
+					"couponPrice": "0",
+					"enabled": true
+				}
+			}
+		],
+		"eth": [
+			{
+				"address": "MockUSDC",
+				"name": "USD Coin",
+				"symbol": "USDC",
+				"privateSale": {
+					"defaultPrice": "1",
+					"couponPrice": "0.5",
+					"enabled": true
+				},
+				"publicSale": {
+					"defaultPrice": "1.5",
+					"couponPrice": "0",
+					"enabled": true
+				}
+			},
+			{
+				"address": "MockUSDT",
+				"name": "Tether USD",
+				"symbol": "USDT",
+				"privateSale": {
+					"defaultPrice": "1",
+					"couponPrice": "0.5",
+					"enabled": true
+				},
+				"publicSale": {
+					"defaultPrice": "1.5",
+					"couponPrice": "0",
+					"enabled": true
+				}
+			}
+		]
+	},
+	"merkleRoots": {
+		"whitelist": "",
+		"coupon": ""
+	}
+}

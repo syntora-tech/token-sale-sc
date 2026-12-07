@@ -1,0 +1,44 @@
+{
+	"network": "mainnet",
+	"treasury": {
+		"address": ""
+	},
+	"totalHardCap": "2000000",
+	"tiers": {
+		"privateSale": {
+			"startTime": "now",
+			"endTime": "+365d",
+			"allocationCap": "1000000",
+			"couponAllocation": "200000",
+			"purchaseLimit": "100000"
+		},
+		"publicSale": {
+			"startTime": "now",
+			"endTime": "+365d",
+			"allocationCap": "1000000",
+			"purchaseLimit": "200000"
+		}
+	},
+	"paymentTokens": [
+		{
+			"address": "0x0000000000000000000000000000000000000000",
+			"name": "Native Token",
+			"symbol": "ETH",
+			"privateSale": {
+				"defaultPrice": "0.1",
+				"couponPrice": "0.05",
+				"enabled": true
+			},
+			"publicSale": {
+				"defaultPrice": "0.15",
+				"couponPrice": "0",
+				"enabled": true
+			}
+		}
+	],
+	"merkleRoots": {
+		"whitelist": "",
+		"coupon": ""
+	}
+}
+

@@ -1,0 +1,23 @@
+{
+	"deployer": {
+		"default": 0
+	},
+	"treasury": {
+		"default": 1
+	},
+	"syncManager": {
+		"default": 6
+	},
+	"user1": {
+		"default": 2
+	},
+	"user2": {
+		"default": 3
+	},
+	"user3": {
+		"default": 4
+	},
+	"admin": {
+		"default": 5
+	}
+}
